@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Welcome | MedCare</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <section class="section">
+    <div class="container">
+      <h2>Welcome to MedCare!</h2>
+      <p>Thank you for signing up, <span id="display-name"></span>.</p>
+    </div>
+  </section>
+
+  <script>
+    const data = JSON.parse(localStorage.getItem('signupData') || '{}');
+    document.getElementById('display-name').textContent = data.fullname || 'User';
+  </script>
+</body>
+</html>
